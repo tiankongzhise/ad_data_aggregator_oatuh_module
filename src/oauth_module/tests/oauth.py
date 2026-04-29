@@ -1,5 +1,5 @@
-from oauth_module.oauth.create_oauth_url import create_oauth_url
-from oauth_module.oauth.get_oauth_code import get_oauth_code
+from oauth_module.oauth_service.create_oauth_url import create_oauth_url
+from oauth_module.oauth_service.get_oauth_code import get_oauth_code
 
 def test_create_douyin_oauth_url():
     platform = 'douyin'

@@ -1,5 +1,5 @@
 from ..config import config
-from ..user import query_user_id
+from ..user_service import query_user_id
 from datetime import datetime
 import httpx
 import copy
